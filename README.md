@@ -110,10 +110,10 @@ The following preprocessing steps were applied:
 
 Run these commands from the project root directory:
 
-'''bash
+```bash
 pip install -r requirements.txt
 python model/train_models.py
-'''
+```
 
 The first run requires an internet connection to download the dataset from the UCI repository. The program generates 'test_data.csv', saves the trained model files under 'model/', and saves evaluation results and graphs under 'outputs/'.
 
