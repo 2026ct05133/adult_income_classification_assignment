@@ -65,9 +65,33 @@ The models were evaluated using Accuracy, AUC, Precision, Recall, F1-score and M
 
 The project generates the following visualizations:
 
-- 'outputs/all_models_metric_comparison.png' – comparison of evaluation metrics across all models.
-- Individual graphs for each evaluation metric.
-- Confusion-matrix graphs for the five models.
+Figure 1: All Models Metrics Evaluation
+
+![All Models Metrics Evaluation](outputs/all_models_metric_comparison.png)
+
+Figure 2: Model Accuracy Comparison
+
+![Model Accuracy Comparison](outputs/accuracy_comparison.png)
+
+Figure 3: ROC Curve Comparison
+
+![ROC Curve Comparison](outputs/auc_comparison.png)
+
+Figure 4: Precision Comparison
+
+![Precision](outputs/precision_comparison.png)
+
+Figure 5: Recall Comparison
+
+![Recall](outputs/recall_comparison.png)
+
+Figure 6: F1-Score Comparison
+
+![F1-Score Comparison](outputs/f1_comparison.png)
+
+Figure 7: MCC Comparison
+
+![MCC Comparison](outputs/mcc_comparison.png)
 
 ### Observations on model performance
 
