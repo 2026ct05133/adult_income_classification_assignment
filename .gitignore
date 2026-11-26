@@ -3,5 +3,4 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 _dataset_cache/
-output/
-data/
+BEGINNER_GUIDE.md
